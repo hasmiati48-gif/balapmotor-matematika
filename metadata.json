@@ -1,0 +1,6 @@
+{
+  "name": "MotoQuiz Informatika 3D",
+  "description": "Game balap motor 3D edukatif dua tim dengan soal Informatika perangkat keras komputer, tribun suporter interaktif, dan efek suara realistis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
